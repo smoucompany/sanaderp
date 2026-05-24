@@ -1,0 +1,8 @@
+{
+  "name": "نظام SanaD لإدارة الوثائق",
+  "description": "نظام ERP متكامل لإدارة ومتابعة الوثائق الحكومية والتراخيص الخاصة بالشركات والموظفين باللغة العربية والإنجليزية",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
